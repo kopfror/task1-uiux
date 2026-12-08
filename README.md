@@ -19,3 +19,11 @@ oh and theres a round dark red button with a white plus. the position is importa
 put it in separate files, index.html style.css script.js and the model in an assets folder. keep the code clean and dont use a lot of html tags, and it needs to work with live server
 
 when you finish check everything i said against what you made and tell me if theres anything you couldnt do or youre not sure about before i try it
+
+
+Student Name: Hamza Shuibat
+ID: missing
+
+Evaluation: 
+9/10
+1. animation is not what required. 
